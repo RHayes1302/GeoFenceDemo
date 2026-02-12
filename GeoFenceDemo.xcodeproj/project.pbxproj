@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		99242E562F3C0C6B00AC6258 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99242E402F3C0C6900AC6258 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99242E472F3C0C6900AC6258;
+			remoteInfo = GeoFenceDemo;
+		};
+		99242E602F3C0C6B00AC6258 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99242E402F3C0C6900AC6258 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99242E472F3C0C6900AC6258;
+			remoteInfo = GeoFenceDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		99242E482F3C0C6900AC6258 /* GeoFenceDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeoFenceDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		99242E552F3C0C6B00AC6258 /* GeoFenceDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeoFenceDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		99242E5F2F3C0C6B00AC6258 /* GeoFenceDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeoFenceDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9957C0922F3E4B4100D0340D /* Exceptions for "GeoFenceDemo" folder in "GeoFenceDemo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 99242E472F3C0C6900AC6258 /* GeoFenceDemo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		99242E4A2F3C0C6900AC6258 /* GeoFenceDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9957C0922F3E4B4100D0340D /* Exceptions for "GeoFenceDemo" folder in "GeoFenceDemo" target */,
+			);
+			path = GeoFenceDemo;
+			sourceTree = "<group>";
+		};
+		99242E582F3C0C6B00AC6258 /* GeoFenceDemoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GeoFenceDemoTests;
+			sourceTree = "<group>";
+		};
+		99242E622F3C0C6B00AC6258 /* GeoFenceDemoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GeoFenceDemoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		99242E452F3C0C6900AC6258 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E522F3C0C6B00AC6258 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E5C2F3C0C6B00AC6258 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		99242E3F2F3C0C6900AC6258 = {
+			isa = PBXGroup;
+			children = (
+				99242E4A2F3C0C6900AC6258 /* GeoFenceDemo */,
+				99242E582F3C0C6B00AC6258 /* GeoFenceDemoTests */,
+				99242E622F3C0C6B00AC6258 /* GeoFenceDemoUITests */,
+				99242E492F3C0C6900AC6258 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		99242E492F3C0C6900AC6258 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				99242E482F3C0C6900AC6258 /* GeoFenceDemo.app */,
+				99242E552F3C0C6B00AC6258 /* GeoFenceDemoTests.xctest */,
+				99242E5F2F3C0C6B00AC6258 /* GeoFenceDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		99242E472F3C0C6900AC6258 /* GeoFenceDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99242E692F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemo" */;
+			buildPhases = (
+				99242E442F3C0C6900AC6258 /* Sources */,
+				99242E452F3C0C6900AC6258 /* Frameworks */,
+				99242E462F3C0C6900AC6258 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				99242E4A2F3C0C6900AC6258 /* GeoFenceDemo */,
+			);
+			name = GeoFenceDemo;
+			packageProductDependencies = (
+			);
+			productName = GeoFenceDemo;
+			productReference = 99242E482F3C0C6900AC6258 /* GeoFenceDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		99242E542F3C0C6B00AC6258 /* GeoFenceDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99242E6C2F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemoTests" */;
+			buildPhases = (
+				99242E512F3C0C6B00AC6258 /* Sources */,
+				99242E522F3C0C6B00AC6258 /* Frameworks */,
+				99242E532F3C0C6B00AC6258 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99242E572F3C0C6B00AC6258 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99242E582F3C0C6B00AC6258 /* GeoFenceDemoTests */,
+			);
+			name = GeoFenceDemoTests;
+			packageProductDependencies = (
+			);
+			productName = GeoFenceDemoTests;
+			productReference = 99242E552F3C0C6B00AC6258 /* GeoFenceDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		99242E5E2F3C0C6B00AC6258 /* GeoFenceDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99242E6F2F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemoUITests" */;
+			buildPhases = (
+				99242E5B2F3C0C6B00AC6258 /* Sources */,
+				99242E5C2F3C0C6B00AC6258 /* Frameworks */,
+				99242E5D2F3C0C6B00AC6258 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99242E612F3C0C6B00AC6258 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99242E622F3C0C6B00AC6258 /* GeoFenceDemoUITests */,
+			);
+			name = GeoFenceDemoUITests;
+			packageProductDependencies = (
+			);
+			productName = GeoFenceDemoUITests;
+			productReference = 99242E5F2F3C0C6B00AC6258 /* GeoFenceDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		99242E402F3C0C6900AC6258 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					99242E472F3C0C6900AC6258 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					99242E542F3C0C6B00AC6258 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 99242E472F3C0C6900AC6258;
+					};
+					99242E5E2F3C0C6B00AC6258 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 99242E472F3C0C6900AC6258;
+					};
+				};
+			};
+			buildConfigurationList = 99242E432F3C0C6900AC6258 /* Build configuration list for PBXProject "GeoFenceDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 99242E3F2F3C0C6900AC6258;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 99242E492F3C0C6900AC6258 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99242E472F3C0C6900AC6258 /* GeoFenceDemo */,
+				99242E542F3C0C6B00AC6258 /* GeoFenceDemoTests */,
+				99242E5E2F3C0C6B00AC6258 /* GeoFenceDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		99242E462F3C0C6900AC6258 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E532F3C0C6B00AC6258 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E5D2F3C0C6B00AC6258 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		99242E442F3C0C6900AC6258 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E512F3C0C6B00AC6258 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99242E5B2F3C0C6B00AC6258 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		99242E572F3C0C6B00AC6258 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99242E472F3C0C6900AC6258 /* GeoFenceDemo */;
+			targetProxy = 99242E562F3C0C6B00AC6258 /* PBXContainerItemProxy */;
+		};
+		99242E612F3C0C6B00AC6258 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99242E472F3C0C6900AC6258 /* GeoFenceDemo */;
+			targetProxy = 99242E602F3C0C6B00AC6258 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		99242E672F3C0C6B00AC6258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		99242E682F3C0C6B00AC6258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		99242E6A2F3C0C6B00AC6258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeoFenceDemo/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need your location in the background to deliver social media ads when you enter or exit geofenced areas, even when the app is not in use";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "We need your location always to deliver social media ads when you enter or exit geofenced areas.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to show nearby campaigns and deliver targeted ads when you enter geofenced areas";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		99242E6B2F3C0C6B00AC6258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GeoFenceDemo/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need your location in the background to deliver social media ads when you enter or exit geofenced areas, even when the app is not in use";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "We need your location always to deliver social media ads when you enter or exit geofenced areas.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to show nearby campaigns and deliver targeted ads when you enter geofenced areas";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		99242E6D2F3C0C6B00AC6258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoFenceDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GeoFenceDemo";
+			};
+			name = Debug;
+		};
+		99242E6E2F3C0C6B00AC6258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoFenceDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GeoFenceDemo";
+			};
+			name = Release;
+		};
+		99242E702F3C0C6B00AC6258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GeoFenceDemo;
+			};
+			name = Debug;
+		};
+		99242E712F3C0C6B00AC6258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.GeoFenceDemoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GeoFenceDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		99242E432F3C0C6900AC6258 /* Build configuration list for PBXProject "GeoFenceDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99242E672F3C0C6B00AC6258 /* Debug */,
+				99242E682F3C0C6B00AC6258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99242E692F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99242E6A2F3C0C6B00AC6258 /* Debug */,
+				99242E6B2F3C0C6B00AC6258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99242E6C2F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99242E6D2F3C0C6B00AC6258 /* Debug */,
+				99242E6E2F3C0C6B00AC6258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99242E6F2F3C0C6B00AC6258 /* Build configuration list for PBXNativeTarget "GeoFenceDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99242E702F3C0C6B00AC6258 /* Debug */,
+				99242E712F3C0C6B00AC6258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 99242E402F3C0C6900AC6258 /* Project object */;
+}
